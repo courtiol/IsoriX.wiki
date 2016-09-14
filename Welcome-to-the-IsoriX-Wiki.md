@@ -8,4 +8,4 @@ We will try to complete this Wiki progressively to provide __IsoriX__ users and 
 
 ## Links to Wiki pages for developers:
 
-[Swapping between stable IsoriX and its development version](dev_mode)
+[Swapping between stable IsoriX and its development version](Two versions)
