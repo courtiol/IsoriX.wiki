@@ -4,7 +4,7 @@ We will try to complete this Wiki progressively to provide __IsoriX__ users and 
 
 ## Links to Wiki pages for users:
 
-Nothing yet...
+[I have an error message, what shall I do?](Error messages)
 
 ## Links to Wiki pages for developers:
 
