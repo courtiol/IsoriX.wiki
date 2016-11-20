@@ -15,7 +15,7 @@ Second, install the development version within the `dev_mode`:
 ```R
 library(devtools)
 dev_mode(on=TRUE)
-install_bitbucket("courtiol/IsoriX_project/IsoriX")
+install_github("courtiol/IsoriX_project/IsoriX")
 dev_mode(on=FALSE)
 ```
 Note that by default the path used by __devtools__ may be inappropriate but I did not find a way to change it without having to then specify it all the time to load the library. So for now, let's keep it simple.
