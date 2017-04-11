@@ -26,7 +26,7 @@ Error in .rasterObjectFromFile(x, band = band, objecttype = "RasterLayer",  :
   Cannot create a RasterLayer object from this file. (file does not exist)
 ```
 
-This is related to two issues, one of which we are responsible for (there is a bug in the GetElev() function in IsoriX 0.4-1). We have solved the bug and dealt with the other (Windows specific) issue in the new function getelev() in the development version. So the best for you is to remove the tiff file from your system if you are in troubles and to copy and paste the code of the file: [gelev.R](https://github.com/courtiol/IsoriX_project/blob/master/IsoriX/R/getelev.R). Then you can just use getelev() and you used to use GetElev():
+This is related to two issues, one of which we are responsible for (there is a bug in the GetElev() function in IsoriX 0.4-1). We have solved the bug and dealt with the other (Windows specific) issue in the new function getelev() in the development version. So the best for you is to remove the tiff file from your system if you are in troubles, update IsoriX to version 0.5 or more, and then you can just use getelev().
 
 ```R
 getelev()
