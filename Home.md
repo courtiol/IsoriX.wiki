@@ -4,7 +4,7 @@ We will try to complete this Wiki progressively to provide __IsoriX__ users and 
 
 ## Links to Wiki pages for users:
 
-[I have an error message, what shall I do?](Error messages)
+[I have an error message, what shall I do?](https://github.com/courtiol/IsoriX_project/wiki/Error-messages)
 
 ## Links to Wiki pages for developers:
 
