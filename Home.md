@@ -12,4 +12,4 @@ We will try to complete this Wiki progressively to provide __IsoriX__ users and 
 
 [Swapping between stable IsoriX and its development version](https://github.com/courtiol/IsoriX_project/wiki/Two-versions)
 
-[Submitting an update to CRAN](https://github.com/courtiol/IsoriX_project/wiki/Useful-links-for-developers)
+[Useful links](https://github.com/courtiol/IsoriX_project/wiki/Useful-links-for-developers)
